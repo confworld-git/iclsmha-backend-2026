@@ -25,7 +25,8 @@ const allowedOrigins = [
   "http://localhost:5174",
   "https://backendiclsmha.cerada.in",
   "https://iclsmha.cerada.in",
-  "http://iclsmha.cerada.in"
+  "http://iclsmha.cerada.in",
+  "https://iclsmha.infinityuniquers.com"
 ];
 
 server.use(cors({
